@@ -24,14 +24,13 @@ It is designed for **learning, revision, and interview preparation**.
 
 ## 📂 Project Structure
 JUnit5Testing/
-├── src/
-│ ├── main/java/
-│ │ └── com/Assertion/
-│ └── test/java/
-│ └── com/Assertion/
-├── pom.xml
-├── .gitignore
-└── README.md
+ ├── pom.xml        
+ ├── src/
+ │   ├── main/java/com/Assertion/
+ │   └── test/java/com/Assertion/
+ ├── .gitignore
+ └── README.md
+
 ---
 
 ## ✅ JUnit 5 Concepts Covered
