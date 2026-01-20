@@ -23,13 +23,21 @@ It is designed for **learning, revision, and interview preparation**.
 ---
 
 ## 📂 Project Structure
-JUnit5Testing/
- ├── pom.xml        
- ├── src/
- │   ├── main/java/com/Assertion/
- │   └── test/java/com/Assertion/
- ├── .gitignore
- └── README.md
+Project root
+pom.xml
+.gitignore
+README.md
+
+src folder
+src/main/java/com/Assertion
+Calculator.java
+StringUtils.java
+(other main classes)
+
+src/test/java/com/Assertion
+CalculatorTest.java
+StringUtilsTest.java
+(other test classes)
 
 ---
 
